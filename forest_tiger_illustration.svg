@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<rect width="1200" height="720" fill="#f7f7f4"/>
+<text x="600" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" fill="#222">FOREST SCENE — RESTING TIGER</text>
+<path d="M0 430 Q180 330 360 430 T720 410 T1200 420 V720 H0Z" fill="none" stroke="#555" stroke-width="3"/>
+<g stroke="#292929" fill="none" stroke-width="9">
+<path d="M110 650V130 M270 650V210 M1010 650V115 M1130 650V200"/>
+<path d="M110 240L30 160 M110 300L200 210 M270 330L200 260 M270 380L350 290 M1010 230L930 155 M1010 310L1090 220 M1130 310L1060 240"/>
+</g>
+<g fill="none" stroke="#555" stroke-width="3">
+<path d="M20 180Q100 70 180 180 M35 250Q110 130 195 250 M190 290Q270 170 350 290 M900 190Q1010 70 1110 190 M950 270Q1050 150 1170 270"/>
+<path d="M350 720L520 390L650 720 M400 720L540 470L690 720" stroke="#777"/>
+<ellipse cx="260" cy="610" rx="75" ry="32"/><ellipse cx="880" cy="590" rx="90" ry="38"/><ellipse cx="1030" cy="520" rx="55" ry="24"/>
+</g>
+<path d="M420 720L500 470L650 470L760 720" fill="#e9eceb" stroke="#555" stroke-width="3"/>
+<g stroke="#777" stroke-width="3"><path d="M470 650l150 10 M490 600l120 8 M510 550l85 8"/></g>
+<!-- resting tiger -->
+<ellipse cx="760" cy="500" rx="150" ry="66" fill="#c9c9c5" stroke="#222" stroke-width="4"/>
+<circle cx="900" cy="465" r="48" fill="#d2d2ce" stroke="#222" stroke-width="4"/>
+<path d="M870 430l-8-42 35 27 M915 426l25-38 10 47" fill="#d2d2ce" stroke="#222" stroke-width="4"/>
+<path d="M650 475l28 60 M700 448l22 75 M755 440l15 75 M810 448l5 72 M855 452l-2 55" stroke="#222" stroke-width="12"/>
+<path d="M625 500q-90 10-80 70q35 35 70 2" fill="none" stroke="#222" stroke-width="8"/>
+<circle cx="916" cy="461" r="5" fill="#222"/><path d="M934 482q-18 18-38 0" fill="none" stroke="#222" stroke-width="3"/>
+<g stroke="#444" stroke-width="2"><path d="M0 680q180-40 340 0t340 0t520 0 M30 700l90-25 75 25 M960 690l100-30 80 30"/></g>
+</svg>
