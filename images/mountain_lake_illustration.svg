@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" fill="#eaf2f5"/>
+<g fill="#fff" stroke="#b7c6cf" stroke-width="2"><circle cx="140" cy="100" r="42"/><circle cx="190" cy="95" r="54"/><circle cx="245" cy="105" r="38/><circle cx="730" cy="100" r="40"/><circle cx="790" cy="95" r="55"/><circle cx="850" cy="105" r="38"/></g>
+<path d="M0 330L150 120 250 245 420 95 570 285 720 130 840 250 1000 150V420H0Z" fill="#858f92" stroke="#59666a" stroke-width="3"/>
+<path d="M150 120l-35 52 42-20 35 38 58 55M420 95l-55 75 54-25 40 45 111 95M720 130l-40 55 45-25 45 40 75 50" fill="#fff"/>
+<path d="M0 330L150 290 270 345 420 300 580 350 720 295 880 340 1000 300V600H0Z" fill="#66865d" stroke="#405d43" stroke-width="3"/>
+<path d="M0 380L220 355 410 390 630 360 810 400 1000 370V600H0Z" fill="#4b9bb4"/>
+<g stroke="#d9eef2" stroke-width="3" fill="none"><path d="M50 440q120 10 240 0t240 0t240 0t180 0M80 485q130 8 260 0t260 0t260 0M40 530q140 7 280 0t280 0t280 0"/></g>
+<path d="M0 600V475L120 445 230 500 320 600M1000 600V470L880 450 790 510 710 600" fill="#8a8174" stroke="#5f5a52" stroke-width="3"/>
+<g fill="#315f43" stroke="#244b35" stroke-width="2"><path d="M90 340l-38 85h76zM90 300l-30 75h60zM210 355l-35 75h70zM890 340l-40 90h80zM960 350l-32 78h64zM700 340l-28 65h56z"/></g>
+<g stroke="#574c39" stroke-width="8"><path d="M90 360v100M210 375v85M890 360v100M960 370v90M700 360v85"/></g>
+<text x="500" y="45" font-family="Arial" font-size="24" text-anchor="middle" fill="#344c56">MOUNTAIN LAKE — ILLUSTRATIVE RECREATION</text>
+</svg>
