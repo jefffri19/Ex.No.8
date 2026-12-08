@@ -1,8 +1,7 @@
 # Experiment No. 8: Reproducing an Image Using Prompts for Image Generation
 
-**Date:** ____________________  
-**Register No.:** ____________________  
-**Name:** ____________________
+**Register No.:** 212225060104 
+
 
 ## 1. Aim
 To demonstrate how text-to-image generation tools can reproduce existing images by creating precise prompts. The experiment identifies the key visual elements of a reference image and describes them in sufficient detail to guide an AI image-generation model.
@@ -93,6 +92,6 @@ The experiment demonstrates how text prompts can be developed from simple descri
 The experiment explains the process of reproducing visual content using text-to-image generation tools. It highlights the importance of analysing a reference image and converting its visual features into a precise prompt. By progressively adding information about the subject, setting, composition, colour, texture and style, the generated result can be guided towards the intended appearance. Prompt refinement and careful comparison are essential for obtaining useful and visually consistent AI-generated images.
 
 ## 12. Reference
-Experiment 8 instructions: https://github.com/jefffri19/Ex.No.8/blob/main/README.md
+
 
 *Repository note: the source repository currently contains the README instructions only; the two scene descriptions and report illustrations are illustrative and are not presented as original repository image files or verified model outputs.*
