@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600">
+<rect width="1000" height="600" fill="#fff"/>
+<path d="M0 330 L180 250 350 320 530 260 720 330 1000 260 V600 H0Z" fill="none" stroke="#555" stroke-width="3"/>
+<g stroke="#222" fill="none" stroke-width="5">
+<path d="M80 560V70 M210 560V120 M850 560V60 M950 560V130 M700 560V170"/>
+<path d="M80 150L20 110M80 190L145 130M80 230L25 190M210 190L160 150M210 230L270 170M850 150L790 110M850 200L920 140M950 220L900 180M700 260L650 220M700 300L760 240"/>
+</g>
+<g fill="none" stroke="#555" stroke-width="2">
+<path d="M310 600L450 260 550 260 690 600"/>
+<path d="M330 540l80 8m-55-50 100 7m-80-55 110 5m-80-55 100 4"/>
+<ellipse cx="190" cy="500" rx="75" ry="30"/><ellipse cx="740" cy="490" rx="90" ry="36"/><ellipse cx="820" cy="420" rx="55" ry="24"/>
+</g>
+<g fill="#ddd" stroke="#222" stroke-width="3">
+<ellipse cx="590" cy="405" rx="105" ry="43"/><circle cx="685" cy="385" r="34"/>
+<path d="M663 357l-8-32 28 20M694 355l23-25 1 37" fill="#ddd"/>
+</g>
+<g stroke="#222" stroke-width="6">
+<path d="M520 385l24 45m35-57 22 56m28-50 17 43m-160-18q-45 20-35 55"/>
+</g>
+<g stroke="#444" stroke-width="2" fill="none"><path d="M475 500q50-12 90 0t90 0m-170 22q50-12 90 0t90 0"/></g>
+<text x="500" y="40" font-family="Arial" font-size="24" text-anchor="middle" fill="#333">FOREST SCENE — ILLUSTRATIVE RECREATION</text>
+</svg>
