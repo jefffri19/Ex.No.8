@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#cfe1eb"/><stop offset="1" stop-color="#f3f6f5"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#4e9db8"/><stop offset="1" stop-color="#1e6688"/></linearGradient></defs>
+<rect width="1200" height="720" fill="url(#sky)"/>
+<text x="600" y="54" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" fill="#304b5b">MOUNTAIN LAKE LANDSCAPE</text>
+<g fill="#fff" opacity=".9"><ellipse cx="220" cy="150" rx="100" ry="35"/><ellipse cx="285" cy="140" rx="75" ry="45"/><ellipse cx="880" cy="155" rx="110" ry="40"/><ellipse cx="950" cy="145" rx="75" ry="48"/></g>
+<path d="M0 420L150 175L280 330L455 120L650 360L825 180L1010 340L1120 220L1200 340V520H0Z" fill="#7f898c" stroke="#56666b" stroke-width="4"/>
+<path d="M150 175l-55 105 62-28 42 45 81 33z M455 120l-90 130 85-36 55 43 145 103z M825 180l-70 115 72-30 50 42 133 33z" fill="#f4f5f2"/>
+<path d="M0 415Q180 360 330 425T650 415T960 420T1200 400V720H0Z" fill="#63875d"/>
+<path d="M0 470Q220 440 420 475T820 465T1200 470V720H0Z" fill="url(#water)"/>
+<g stroke="#d9eff3" stroke-width="5" opacity=".8"><path d="M110 535h280 M460 570h350 M180 620h240 M760 515h300 M520 660h390"/></g>
+<path d="M0 720V565l100-45 130 40 95 160 M1200 720V550l-100-40-130 55-110 155" fill="#8d8274" stroke="#5d584f" stroke-width="4"/>
+<g fill="#315f43" stroke="#244b35" stroke-width="3">
+<path d="M90 490l55-145 55 145z M155 495l45-120 45 120z M1000 495l60-160 60 160z M1080 505l45-125 45 125z M850 470l42-110 42 110z"/>
+</g>
+<g stroke="#5a4b37" stroke-width="10"><path d="M145 500v-100 M200 500v-80 M1060 500V390 M1120 510V410 M890 475V390"/></g>
+</svg>
